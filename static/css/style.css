@@ -1,0 +1,354 @@
+
+* { box-sizing: border-box; }
+
+:root{
+  --nav-bg: #0b1120;
+  --text: #111827;
+  --muted: #6b7280;
+
+  --panel-bg: rgba(191, 207, 243, 0.68);
+  --panel-border: rgba(26, 10, 140, 0.28);
+
+  --primary: #2563eb;
+  --primary2: #4f46e5;
+
+  --shadow: 0 18px 45px rgba(0,0,0,0.20);
+}
+
+html, body{
+  height: 100%;
+}
+
+
+body{
+  margin: 0;
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+  background: #f3f4f6;
+  color: var(--text);
+
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.page{
+  width: 100%;
+}
+
+
+main.page{
+  flex: 1;
+  display: block;
+}
+
+/* =========================
+   NAVBAR
+========================= */
+.navbar{
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1.2rem 2rem;
+  background: var(--nav-bg);
+  color: #f9fafb;
+  font-size: 1.05rem;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.12);
+}
+
+.brand-text{
+  font-weight: 800;
+  font-size: 20px;
+  background: linear-gradient(135deg,#3b82f6,#0ea5e9,#06b6d4);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.nav-right a{
+  color: #e5e7eb;
+  margin-left: 22px;
+  font-size: 15px;
+  text-decoration: none;
+  opacity: 0.88;
+  transition: 0.25s ease;
+}
+
+.nav-right a:hover{
+  opacity: 1;
+  color: #38bdf8;
+}
+
+.active-link{
+  opacity: 1;
+  color: #38bdf8 !important;
+  font-weight: 700;
+}
+
+/* =========================
+   HERO (HOME) - SOLID BG
+========================= */
+.hero{
+  position: relative;
+  padding: 4rem 2rem;
+  min-height: 520px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+ 
+  background: radial-gradient(circle at top, #dbeafe 0%, #e5ecf7 40%, #e5ecf7 100%);
+}
+
+/* old overlay not needed */
+.hero-bg{ display:none; }
+
+.hero-panel{
+  position: relative;
+  max-width: 1000px;
+  text-align: center;
+  padding: 3rem 3.2rem;
+  border-radius: 32px;
+  backdrop-filter: blur(22px);
+  background: var(--panel-bg);
+  border: 5px solid var(--panel-border);
+  box-shadow: var(--shadow);
+}
+
+.hero-panel h1{
+  font-size: 3.0rem;
+  margin: 0 0 1rem;
+  font-weight: 900;
+  color: #1a0770;
+}
+
+.hero-panel p{
+  font-size: 1.05rem;
+  margin: 0 0 2rem;
+  color: #000103;
+  line-height: 1.55;
+}
+
+/* HERO BUTTON */
+.btn-primary{
+  padding: 14px 32px;
+  border-radius: 999px;
+  border: none;
+  cursor: pointer;
+  font-size: 15px;
+  font-weight: 700;
+  background: linear-gradient(135deg, var(--primary), var(--primary2));
+  color: #fff;
+  box-shadow: 0 10px 26px rgba(37,99,235,0.30);
+  transition: 0.25s ease;
+}
+.btn-primary:hover{
+  transform: translateY(-2px);
+  box-shadow: 0 16px 40px rgba(37,99,235,0.40);
+}
+
+.hero-badges{
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  margin-top: 2.1rem;
+  flex-wrap: wrap;
+}
+
+.badge{
+  background: rgba(131, 155, 207, 0.15);
+  border: 1px solid rgba(18, 2, 88, 0.25);
+  padding: 0.85rem 1.2rem;
+  border-radius: 18px;
+  backdrop-filter: blur(12px);
+  font-size: 0.95rem;
+  color: #0c0000;
+}
+
+.badge-label{
+  font-weight: 700;
+  margin-right: 0.55rem;
+}
+.badge-value{
+  font-weight: 600;
+}
+
+/* =========================
+   ABOUT SECTION (HOME)
+========================= */
+.intro-section{
+  background: linear-gradient(135deg,#e8f0fc 0%,#dfe7f5 100%);
+  padding: 5rem 2rem 6rem;
+}
+
+.about-container{
+  max-width: 1250px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.about-container h2{
+  font-size: 38px;
+  font-weight: 900;
+  color: #1a0770;
+  margin: 0 0 1rem;
+}
+
+.muted{
+  max-width: 760px;
+  margin: 0 auto 3.2rem;
+  color: #475569;
+  font-size: 16px;
+  line-height: 1.75;
+}
+
+/* INFO CARDS GRID */
+.info-grid{
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 28px;
+}
+
+.info-card{
+  background: linear-gradient(
+    135deg,
+    rgba(97, 130, 159, 0.5),
+    rgba(113, 121, 146, 0.45),
+    rgba(49, 53, 60, 0.42)
+  );
+  border: 2px solid rgba(151, 178, 222, 0.4);
+  box-shadow: 0 10px 28px rgba(0,0,0,0.16);
+  padding: 34px 30px;
+  border-radius: 26px;
+  text-align: center;
+  backdrop-filter: blur(18px);
+  color: #010815;
+  transition: 0.3s ease;
+}
+
+.info-card:hover{
+  transform: translateY(-4px);
+  border-color: rgba(59,130,246,0.65);
+  box-shadow: 0 16px 38px rgba(0,0,0,0.22);
+}
+
+.info-card h3{
+  color: #1a0770;
+  font-size: 20px;
+  margin: 0 0 1rem;
+  font-weight: 800;
+}
+
+.info-card p,
+.info-card li{
+  color: #000309;
+  font-size: 16px;
+  line-height: 1.65;
+}
+
+.info-card ul{
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+/* =========================
+   COMMON INPUTS (URL)
+========================= */
+.field-label{
+  display: block;
+  font-size: 13px;
+  color: #475569;
+  margin: 8px 0 6px;
+  font-weight: 700;
+}
+
+.text-input{
+  width: 100%;
+  padding: 11px 12px;
+  border-radius: 12px;
+  border: 1px solid #cbd5e1;
+  font-size: 14px;
+  outline: none;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+  background: rgba(255,255,255,0.85);
+}
+
+.text-input::placeholder{
+  color: #94a3b8;
+}
+
+.text-input:focus{
+  border-color: #3b82f6;
+  box-shadow: 0 0 0 2px rgba(59, 130, 246, 0.25);
+}
+
+.mini-spacer{
+  height: 10px;
+}
+
+/* =========================
+   URL PANEL OUTPUT (pretty)
+========================= */
+.result-box{
+  margin-top: 10px;
+  background: rgba(255, 255, 255, 0.80);
+  border: 1px solid rgba(148, 163, 184, 0.95);
+  border-radius: 14px;
+  padding: 12px 14px;
+}
+
+.result-row{
+  font-size: 14px;
+  padding: 8px 0;
+  border-bottom: 1px solid rgba(226, 232, 240, 0.95);
+  display: flex;
+  gap: 8px;
+  align-items: flex-start;
+}
+
+.result-row:last-child{
+  border-bottom: none;
+}
+
+.result-row strong{
+  min-width: 92px;
+  display: inline-block;
+  color: #0f172a;
+}
+
+.result-row span{
+  color: #111827;
+  font-weight: 600;
+  word-break: break-word;
+  line-height: 1.35;
+}
+
+/* =========================
+   FOOTER (always bottom)
+========================= */
+.footer{
+  margin-top: auto; 
+  text-align: center;
+  padding: 18px;
+  font-size: 14px;
+  color: #f9fafb;
+  background: var(--nav-bg);
+  border-top: 1px solid rgba(59,130,246,0.22);
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+@media (max-width: 920px){
+  .info-grid{ grid-template-columns: 1fr; }
+  .hero-panel{ padding: 26px 18px; }
+  .hero-panel h1{ font-size: 2.3rem; }
+}
+
+@media (max-width: 520px){
+  .navbar{ padding: 1rem 1rem; }
+  .nav-right a{ margin-left: 14px; font-size: 14px; }
+  .hero-panel{ border-radius: 22px; }
+}

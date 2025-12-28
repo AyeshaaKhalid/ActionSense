@@ -1,0 +1,12 @@
+{
+  "applauding": 0,
+  "brushing_teeth": 1,
+  "cleaning_the_floor": 2,
+  "climbing": 3,
+  "cooking": 4,
+  "cutting_vegetables": 5,
+  "drinking": 6,
+  "jumping": 7,
+  "phoning": 8,
+  "playing_guitar": 9
+}

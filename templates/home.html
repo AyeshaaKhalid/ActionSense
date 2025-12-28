@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>ActionSense – Action Recognition</title>
+  <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+
+<header class="navbar">
+  <div class="nav-left">
+    <span class="brand-text">ActionSense</span>
+  </div>
+  <nav class="nav-right">
+    <a href="/">Home</a>
+    <a href="/dashboard">Dashboard</a>
+  </nav>
+</header>
+
+<main class="page">
+
+  <section class="hero hero-solid">
+    <div class="hero-panel">
+      <h1>AI-Based Action Recognition</h1>
+      <p>
+        Upload a human activity image and let <strong>CNN + LSTM</strong> predict the action.
+        ActionSense also generates a short caption for the detected action.
+      </p>
+
+      <button class="btn-primary" onclick="location.href='/dashboard'">Get Started →</button>
+
+      <div class="hero-badges">
+        <div class="badge"><span class="badge-label">Model</span><span class="badge-value">ResNet18 + LSTM </span></div>
+        <div class="badge"><span class="badge-label">Input</span><span class="badge-value">Image</span></div>
+        <div class="badge"><span class="badge-label">Task</span><span class="badge-value">Action + Caption</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section intro-section">
+    <div class="about-container">
+      <h2>About the Project</h2>
+
+      <p class="muted">
+        ActionSense recognises human actions from images using a CNN feature extractor and an LSTM classifier.
+        It returns the predicted action, confidence score, and a caption.
+      </p>
+
+      <div class="info-grid">
+        <div class="info-card">
+          <h3>Target Use-Cases</h3>
+          <p>Sports analytics, surveillance, fitness tracking, smart classrooms, and content tagging.</p>
+        </div>
+
+        <div class="info-card">
+          <h3>Key Features</h3>
+          <ul>
+            <li>Upload image and get action prediction</li>
+            <li>Confidence score + caption output</li>
+           
+          </ul>
+        </div>
+
+        <div class="info-card">
+          <h3>Deployment</h3>
+          <p>
+            The trained model is exported as a <strong>PyTorch</strong> file with class mappings for easy deployment.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">© 2025 ActionSense – Action Recognition</footer>
+</body>
+</html>
